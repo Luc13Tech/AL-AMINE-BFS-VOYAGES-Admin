@@ -1,5 +1,5 @@
 /* Service worker de l'espace de gestion : fichiers de l'application en cache, données toujours en direct. */
-const CACHE = 'abv-admin-v1';
+const CACHE = 'abv-admin-v2';
 const SHELL = ['/', '/index.html', '/css/admin.css', '/js/app.js', '/js/api.js', '/js/ui.js', '/js/forms.js', '/js/media.js', '/img/logo.jpg'];
 
 self.addEventListener('install', (e) => {

@@ -319,7 +319,7 @@ td.actions .icon-btn { width: 34px; height: 34px; margin-inline-start: 4px; }
 /* ---------- Réservation ---------- */
 .dossier-head { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
 .ref-big { font-size: clamp(28px, 3vw, 38px); letter-spacing: 0.04em; color: var(--em-900); }
-.money-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.money-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .money-row div { background: var(--bg); border-radius: 12px; padding: 12px 14px; }
 .money-row span { display: block; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .money-row b { white-space: nowrap; font-size: 20px; font-weight: 400; color: var(--em-900); font-variant-numeric: tabular-nums; }
